@@ -326,7 +326,8 @@ volume = {2026},
 number = {0907},
 pages = {},
 year = {2026},
-doi = {10.26434/chemrxiv.15008309/v2}
+doi = {10.26434/chemrxiv.15008309/v2}}
+```
 
 ## Data availability
 
