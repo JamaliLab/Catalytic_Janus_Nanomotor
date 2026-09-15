@@ -316,8 +316,17 @@ If figures are to be saved automatically, this path can be changed to a desired 
 If you use this dataset or analysis code, please cite the associated ChemRxiv manuscript:
 
 > **Polarity-resolved imaging reveals active transport in catalytic Janus nanomotors.**
-
-Please use the final bibliographic information and DOI provided on the ChemRxiv manuscript page.
+```bibtex
+@article{
+doi:10.26434/chemrxiv.15008309/v2,
+author = {Isabel Panicker  and Katherinne I. Requejo  and Ricardo Ruiz  and Assaf Ben-Moshe  and Carlos Bustamante  and A. Paul Alivisatos  and Vida Jamali },
+title = {Polarity-resolved imaging reveals active transport in catalytic Janus nanomotors},
+journal = {ChemRxiv},
+volume = {2026},
+number = {0907},
+pages = {},
+year = {2026},
+doi = {10.26434/chemrxiv.15008309/v2}
 
 ## Data availability
 
